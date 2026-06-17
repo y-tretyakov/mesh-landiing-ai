@@ -1,9 +1,92 @@
-node_modules
-.nuxt
-.output
-dist
-.data
+# Dependencies
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Build outputs
+.nuxt/
+.output/
+dist/
+.cache/
+
+# Environment variables
 .env
+.env.local
+.env.*.local
 .dev.vars
-.wrangler
+
+# Cloudflare & Wrangler
+.wrangler/
+wrangler.toml.local
+.data/
+*.wrangler-local.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.swp
+.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editors
+.editorconfig.local
+*.swp
+*.swo
+*~
+.#*
+
+# Logs
 *.log
+npm-debug.log*
+npm-error.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+.history/
+.vuepress/dist
+.cache
+.serverless/
+.fusebox/
+.dynamodb/
+.env.test
+.venv
+env.bak
+venv.bak
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# kubeconfig
+kubeconfig.yaml
+
+# TypeScript
+*.tsbuildinfo
