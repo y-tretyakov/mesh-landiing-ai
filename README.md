@@ -1,39 +1,39 @@
 # MESH v4.0
 
-Лендінг інтернет-провайдера **MESH** ([mesh.org.ua](https://mesh.org.ua)) — м. Чугуїв, Харківська область. Сучасний маркетинговий сайт з AI-помічником, формою підключення, аналітикою та адмін-панеллю.
+Лендинг интернет-провайдера **MESH** ([mesh.org.ua](https://mesh.org.ua)) — г. Чугуев, Харьковская область. Современный маркетинговый сайт с AI-ассистентом, формой подключения, аналитикой и админ-панелью.
 
-**Власник:** ТОВ «БЮРО ПОСЛУГ ПЛЮС»
+**Владелец:** ООО «БЮРО УСЛУГ ПЛЮС»
 
 ---
 
-## Технології
+## Технологии
 
-| Шар | Стек |
-|-----|------|
+| Уровень | Стек |
+|---------|------|
 | Frontend | [Nuxt 4](https://nuxt.com), Vue 3, TypeScript |
-| Стилі | Tailwind CSS, `@tailwindcss/typography` |
-| i18n | `@nuxtjs/i18n` — українська (за замовч.), російська, англійська |
-| Зображення | `@nuxt/image` (WebP/AVIF, опційно Cloudflare Images) |
+| Стили | Tailwind CSS, `@tailwindcss/typography` |
+| i18n | `@nuxtjs/i18n` — украинский (по умолчанию), русский, английский |
+| Изображения | `@nuxt/image` (WebP/AVIF, опционально Cloudflare Images) |
 | Хостинг | Cloudflare Pages (Nitro preset `cloudflare_pages`) |
-| База даних | Cloudflare D1 (SQLite) — заявки, відгуки, аналітика |
-| AI | Google Gemini API — консультант з тарифів і FAQ |
+| База данных | Cloudflare D1 (SQLite) — заявки, отзывы, аналитика |
+| AI | Google Gemini API — консультант по тарифам и FAQ |
 | CI/CD | GitHub Actions → Cloudflare Pages |
 
 ---
 
-## Вимоги
+## Требования
 
-- **Node.js** 20 LTS або новіший (рекомендовано 22 — як у CI)
+- **Node.js** 20 LTS или новее (рекомендуется 22 — как в CI)
 - **npm** 10+
-- **Wrangler** 4.x (встановлюється як devDependency)
-- Обліковий запис **Cloudflare** (для деплою та D1)
-- Ключ **Google Gemini API** (для AI-помічника)
+- **Wrangler** 4.x (устанавливается как devDependency)
+- Учётная запись **Cloudflare** (для деплоя и D1)
+- Ключ **Google Gemini API** (для AI-ассистента)
 
 ---
 
-## Швидкий старт (локально)
+## Быстрый старт (локально)
 
-### 1. Клонування та залежності
+### 1. Клонирование и зависимости
 
 ```bash
 git clone <repository-url> MESH-v4.0
@@ -41,44 +41,44 @@ cd MESH-v4.0
 npm install
 ```
 
-### 2. Змінні середовища
+### 2. Переменные окружения
 
 ```bash
 cp .dev.vars.example .dev.vars
 ```
 
-Відредагуйте `.dev.vars` — мінімум `GEMINI_API_KEY`. Файл у `.gitignore`, у репозиторій не потрапляє.
+Отредактируйте `.dev.vars` — минимум `GEMINI_API_KEY`. Файл в `.gitignore`, в репозиторий не попадёт.
 
-### 3. База даних D1 (локально)
+### 3. База данных D1 (локально)
 
 ```bash
 npm run db:migrate:local
 ```
 
-Створює таблиці `leads`, `reviews`, `analytics_events` і наповнює демо-відгуки.
+Создаёт таблицы `leads`, `reviews`, `analytics_events` и заполняет демо-отзывы.
 
-### 4. Режими розробки
+### 4. Режимы разработки
 
-#### A. UI-розробка (швидкий HMR)
+#### A. UI-разработка (быстрый HMR)
 
 ```bash
 npm run dev
 ```
 
-Відкрийте [http://127.0.0.1:3000](http://127.0.0.1:3000)
+Откройте [http://127.0.0.1:3000](http://127.0.0.1:3000)
 
-Підходить для вёрстки та компонентів. API-маршрути з D1 можуть бути недоступні без прив'язки Cloudflare.
+Подходит для вёрстки и компонентов. API-маршруты с D1 могут быть недоступны без привязки Cloudflare.
 
-#### B. Повний стек (API + D1)
+#### B. Полный стек (API + D1)
 
 ```bash
 npm run build
 npx wrangler pages dev dist
 ```
 
-Емуляція Cloudflare Pages з локальною D1. Потрібен `.dev.vars` з ключами.
+Эмуляция Cloudflare Pages с локальной D1. Требуется `.dev.vars` с ключами.
 
-### 5. Перевірка продакшн-збірки
+### 5. Проверка продакшн-сборки
 
 ```bash
 npm run build
@@ -87,32 +87,32 @@ npm run preview
 
 ---
 
-## Скрипти npm
+## Скрипты npm
 
-| Команда | Опис |
-|---------|------|
+| Команда | Описание |
+|---------|---------|
 | `npm run dev` | Dev-сервер Nuxt |
-| `npm run build` | Продакшн-збірка → `dist/` |
-| `npm run preview` | Попередній перегляд збірки |
-| `npm run deploy` | Збірка + деплой на Cloudflare Pages |
-| `npm run db:migrate:local` | Міграції D1 (локально) |
-| `npm run db:migrate:remote` | Міграції D1 (продакшн) |
+| `npm run build` | Продакшн-сборка → `dist/` |
+| `npm run preview` | Предпросмотр сборки |
+| `npm run deploy` | Сборка + деплой на Cloudflare Pages |
+| `npm run db:migrate:local` | Миграции D1 (локально) |
+| `npm run db:migrate:remote` | Миграции D1 (продакшн) |
 
 ---
 
-## Змінні середовища
+## Переменные окружения
 
-| Змінна | Тип | Опис |
-|--------|-----|------|
+| Переменная | Тип | Описание |
+|------------|-----|---------|
 | `GEMINI_API_KEY` | Secret | Ключ Google Gemini для `/api/gemini` |
 | `ADMIN_SECRET` | Secret | Пароль для `/admin` |
-| `NUXT_PUBLIC_SITE_URL` | Public | Канонічний URL сайту (за замовч. `https://mesh.org.ua`) |
-| `NUXT_PUBLIC_CF_IMAGES_HASH` | Public | Hash Cloudflare Images (опційно) |
-| `NUXT_PUBLIC_SOCIAL_TELEGRAM` | Public | Посилання Telegram |
-| `NUXT_PUBLIC_SOCIAL_FACEBOOK` | Public | Посилання Facebook |
-| `NUXT_PUBLIC_SOCIAL_YOUTUBE` | Public | Посилання YouTube |
+| `NUXT_PUBLIC_SITE_URL` | Public | Канонический URL сайта (по умолчанию `https://mesh.org.ua`) |
+| `NUXT_PUBLIC_CF_IMAGES_HASH` | Public | Hash Cloudflare Images (опционально) |
+| `NUXT_PUBLIC_SOCIAL_TELEGRAM` | Public | Ссылка Telegram |
+| `NUXT_PUBLIC_SOCIAL_FACEBOOK` | Public | Ссылка Facebook |
+| `NUXT_PUBLIC_SOCIAL_YOUTUBE` | Public | Ссылка YouTube |
 
-У Cloudflare Pages secrets задаються в Dashboard → Settings → Environment variables.
+В Cloudflare Pages секреты задаются в Dashboard → Settings → Environment variables.
 
 ---
 
@@ -124,35 +124,35 @@ npm run preview
 npm run deploy
 ```
 
-Потрібна авторизація Wrangler (`npx wrangler login`).
+Требуется авторизация Wrangler (`npx wrangler login`).
 
 ### Через GitHub Actions
 
 Workflow: `.github/workflows/deploy.yml`
 
-При пуші в `main` автоматично:
+При пуше в `main` автоматически:
 1. `npm ci` + `npm run build`
 2. `wrangler pages deploy dist --project-name=mesh-landing`
 
-**Secrets у репозиторії:**
+**Секреты в репозитории:**
 
-| Secret | Опис |
-|--------|------|
-| `CLOUDFLARE_API_TOKEN` | API-токен з правами Pages |
-| `CLOUDFLARE_ACCOUNT_ID` | ID акаунту Cloudflare |
+| Секрет | Описание |
+|--------|---------|
+| `CLOUDFLARE_API_TOKEN` | API-токен с правами Pages |
+| `CLOUDFLARE_ACCOUNT_ID` | ID аккаунта Cloudflare |
 | `GEMINI_API_KEY` | Ключ Gemini (build-time) |
 
-### Перший деплой Cloudflare
+### Первый деплой Cloudflare
 
-1. Створіть проєкт Pages `mesh-landing`
-2. Створіть D1 базу `mesh-leads`, скопіюйте `database_id` у `wrangler.toml`
-3. Прив'яжіть D1 binding `DB` до Pages-проєкту
-4. Додайте secrets у Pages (GEMINI_API_KEY, ADMIN_SECRET)
-5. Запустіть `npm run db:migrate:remote`
+1. Создайте проект Pages `mesh-landing`
+2. Создайте D1 базу `mesh-leads`, скопируйте `database_id` в `wrangler.toml`
+3. Привяжите D1 binding `DB` к Pages-проекту
+4. Добавьте секреты в Pages (GEMINI_API_KEY, ADMIN_SECRET)
+5. Запустите `npm run db:migrate:remote`
 
 ---
 
-## Структура проєкту
+## Структура проекта
 
 ```
 MESH-v4.0/
@@ -165,7 +165,7 @@ MESH-v4.0/
 │   │   ├── effects/        # Plexus, MeshCanvas
 │   │   └── seo/            # JSON-LD
 │   ├── composables/        # useTheme, useAnalytics, …
-│   ├── content/            # agreement.uk.html (публічний договір)
+│   ├── content/            # agreement.uk.html (публичный договор)
 │   ├── pages/              # /, /agreement, /admin
 │   ├── plugins/            # analytics.client.ts
 │   └── utils/              # tariffs, coverage, address, …
@@ -173,50 +173,50 @@ MESH-v4.0/
 ├── server/
 │   ├── api/                # REST endpoints (Nitro)
 │   └── routes/             # sitemap.xml
-├── migrations/             # D1 SQL міграції
-├── public/images/          # Статичні зображення
+├── migrations/             # D1 SQL миграции
+├── public/images/          # Статичные изображения
 ├── nuxt.config.ts
 ├── wrangler.toml
-└── docs/PROJECT.md         # Детальна документація
+└── docs/PROJECT.md         # Детальная документация
 ```
 
 ---
 
-## Основні можливості
+## Основные возможности
 
-- **Адаптивний дизайн** — mobile-first, sticky CTA, мобільне меню
-- **Тема** — тёмна за замовчуванням, перемикач light/dark
-- **Мова** — українська за замовчуванням, перемикач UA/RU/EN
-- **Публічний договір** — `/agreement`, повний текст українською
-- **Тарифи** — Econom / Standart / Premium, калькулятор і порівняння
-- **Перевірка адреси** — зони покриття Чугуєва та району
-- **AI-помічник** — Gemini: підбір тарифу та відповіді на FAQ
-- **Форма підключення** — 3-кроковий wizard, збереження в D1
-- **Відгуки** — карусель з D1
-- **Speed test** — віджет тесту швидкості
-- **Аналітика** — воронка подій у D1
-- **Адмін** — `/admin` (заявки, події, воронка)
+- **Адаптивный дизайн** — mobile-first, sticky CTA, мобильное меню
+- **Тема** — тёмная по умолчанию, переключатель light/dark
+- **Язык** — украинский по умолчанию, переключатель UA/RU/EN
+- **Публичный договор** — `/agreement`, полный текст на украинском
+- **Тарифы** — Econom / Standart / Premium, калькулятор и сравнение
+- **Проверка адреса** — зоны покрытия Чугуева и района
+- **AI-ассистент** — Gemini: подбор тарифа и ответы на FAQ
+- **Форма подключения** — 3-шаговый wizard, сохранение в D1
+- **Отзывы** — карусель с D1
+- **Speed test** — виджет теста скорости
+- **Аналитика** — воронка событий в D1
+- **Админ** — `/admin` (заявки, события, воронка)
 - **SEO** — JSON-LD, sitemap, Open Graph, security headers
 
 ---
 
-## API (коротко)
+## API (кратко)
 
-| Метод | Шлях | Опис |
-|-------|------|------|
-| `POST` | `/api/leads` | Заявка на підключення |
-| `GET` | `/api/reviews` | Опубліковані відгуки |
+| Метод | Путь | Описание |
+|-------|------|---------|
+| `POST` | `/api/leads` | Заявка на подключение |
+| `GET` | `/api/reviews` | Опубликованные отзывы |
 | `POST` | `/api/gemini` | AI-консультант |
-| `POST` | `/api/analytics` | Подія аналітики |
-| `GET` | `/api/admin/dashboard` | Дані адмін-панелі (auth) |
-| `GET` | `/sitemap.xml` | Карта сайту |
+| `POST` | `/api/analytics` | События аналитики |
+| `GET` | `/api/admin/dashboard` | Данные админ-панели (auth) |
+| `GET` | `/sitemap.xml` | Карта сайта |
 
-Детальніше — у [docs/PROJECT.md](docs/PROJECT.md).
+Подробнее — в [docs/PROJECT.md](docs/PROJECT.md).
 
 ---
 
-## Ліцензія
+## Лицензия
 
-Приватний проєкт. © ТОВ «БЮРО ПОСЛУГ ПЛЮС».
+Приватный проект. © ООО «БЮРО УСЛУГ ПЛЮС».
 
-Сайт розроблено [@CodeWarlord](https://github.com/CodeWarlord).
+Сайт разработан [@CodeWarlord](https://github.com/CodeWarlord).
