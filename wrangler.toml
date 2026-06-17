@@ -1,0 +1,13 @@
+name = "mesh-landing"
+compatibility_date = "2025-07-15"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mesh-leads"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[vars]
+NUXT_PUBLIC_SITE_URL = "https://mesh.org.ua"

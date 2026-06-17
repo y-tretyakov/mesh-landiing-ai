@@ -1,0 +1,278 @@
+{
+  "brand": {
+    "name": "MESH",
+    "tagline": "internet provider"
+  },
+  "nav": {
+    "tariffs": "Plans",
+    "benefits": "Benefits",
+    "reviews": "Reviews",
+    "faq": "FAQ",
+    "ai": "AI ✨",
+    "cabinet": "My Account",
+    "connect": "Get Connected",
+    "agreement": "Public agreement",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menuTitle": "Menu",
+    "mainNav": "Main navigation"
+  },
+  "hero": {
+    "badge": "GPON · up to 1 Gbps · Chuhuiv",
+    "title": "Internet that",
+    "titleAccent": "connects",
+    "subtitle": "Stable fiber connection for streaming, gaming, and work without compromise.",
+    "addressPlaceholder": "Enter your address to check availability",
+    "addressLabel": "Address for coverage check",
+    "check": "Check",
+    "ctaConnect": "Connect now",
+    "checking": "Checking...",
+    "validationError": "Please enter your address.",
+    "perk1": "Setup in 1–3 days",
+    "perk2": "Unlimited traffic",
+    "perk3": "AI assistant"
+  },
+  "trust": {
+    "title": "Why customers trust us"
+  },
+  "stats": {
+    "title": "Network stats"
+  },
+  "audiences": {
+    "title": "Internet for everyone",
+    "subtitle": "Pick your scenario — MESH adapts to your needs"
+  },
+  "tariffs": {
+    "title": "Choose your perfect plan",
+    "subtitle": "Unlimited traffic on all plans",
+    "popular": "Popular",
+    "perMonth": "UAH/mo",
+    "connect": "Get Connected"
+  },
+  "calculator": {
+    "title": "Plan calculator",
+    "subtitle": "Tell us your needs — we'll recommend the best plan",
+    "devices": "Devices at home",
+    "users": "Users",
+    "gaming": "Online gaming",
+    "streaming4k": "4K streaming",
+    "remoteWork": "Remote work",
+    "recommended": "Recommended plan",
+    "connect": "Get Connected"
+  },
+  "compare": {
+    "title": "Plan comparison"
+  },
+  "why": {
+    "title": "Why choose MESH?"
+  },
+  "reviews": {
+    "title": "Customer reviews",
+    "rating": "Rating {n} of 5"
+  },
+  "ai": {
+    "badge": "✨ AI assistant",
+    "title": "Not sure which plan to pick?",
+    "subtitle": "Describe your needs — AI will find the best option",
+    "modeTariff": "Plan picker",
+    "modeFaq": "Questions",
+    "tariffPlaceholder": "E.g.: I work from home, have video calls, and watch 4K movies in the evening...",
+    "faqPlaceholder": "Enter your question here...",
+    "tariffValidation": "Please describe what you need the internet for.",
+    "faqValidation": "Please enter your question.",
+    "tariffSubmit": "Suggest a plan",
+    "faqSubmit": "Ask",
+    "thinking": "AI is thinking..."
+  },
+  "faq": {
+    "title": "Frequently asked questions"
+  },
+  "connect": {
+    "title": "Connect MESH",
+    "subtitle": "Leave a request — our technician will call within 24 hours",
+    "successTitle": "Request received!",
+    "successText": "Our technician will contact you to schedule installation.",
+    "address": "Address",
+    "addressPlaceholder": "Chuhuiv, street...",
+    "available": "✓ Address is in coverage area",
+    "unavailable": "Your request will be saved for future coverage",
+    "selectTariff": "Choose a plan",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "phone": "Phone",
+    "phonePlaceholder": "+38 (0__) ___-__-__",
+    "notes": "Comment (optional)",
+    "notesPlaceholder": "Best time to call...",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit",
+    "tariffSummary": "Plan: {name} — {price} UAH/mo",
+    "errorAddress": "Enter your address.",
+    "errorPhone": "Enter your phone number.",
+    "errorSubmit": "Failed to submit. Please try again or call us."
+  },
+  "speedTest": {
+    "title": "Speed test",
+    "subtitle": "Estimate your connection quality with the MESH network",
+    "start": "Run test",
+    "running": "Testing...",
+    "ping": "Ping",
+    "download": "Download",
+    "upload": "Upload",
+    "ms": "ms",
+    "mbps": "Mbps",
+    "hint": "Result is approximate — connect GPON for accurate measurement"
+  },
+  "footer": {
+    "tagline": "Your reliable guide to fast internet.",
+    "contacts": "Contacts",
+    "location": "Kharkiv region, Chuhuiv",
+    "navigation": "Navigation",
+    "agreement": "Public agreement",
+    "connectTitle": "Connect",
+    "connectCta": "Leave a request",
+    "social": "Follow us",
+    "copyright": "© {year} MESH. All rights reserved.",
+    "company": "BUREAU OF SERVICES PLUS LLC",
+    "credits": "Built by {'@'}CodeWarlord"
+  },
+  "sticky": {
+    "check": "Check",
+    "call": "Call us"
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "scrollToTop": "Scroll to top",
+    "goHome": "Go to home",
+    "perMonth": "UAH/mo",
+    "uah": "UAH"
+  },
+  "agreement": {
+    "title": "Public agreement",
+    "backHome": "← Back to home",
+    "seoTitle": "Public agreement — MESH",
+    "seoDescription": "Public agreement for the provision of telecommunications services by MESH internet provider."
+  },
+  "admin": {
+    "title": "MESH Admin",
+    "login": "Sign in",
+    "password": "Admin password",
+    "leads": "Leads",
+    "events": "Analytics events",
+    "funnel": "Conversion funnel",
+    "heroViews": "Hero impressions",
+    "heroClicks": "Hero CTA clicks",
+    "connectSubmits": "Connect submissions",
+    "speedTest": "Speed tests",
+    "noData": "No data",
+    "logout": "Sign out",
+    "invalidPassword": "Invalid password"
+  },
+  "content": {
+    "trust": [
+      { "icon": "⚡", "label": "GPON fiber" },
+      { "icon": "🛡️", "label": "24/7 support" },
+      { "icon": "📅", "label": "Setup in 1–3 days" },
+      { "icon": "📍", "label": "Local company" }
+    ],
+    "stats": {
+      "uptime": { "label": "Network uptime" },
+      "speed": { "label": "Max speed" },
+      "ping": { "label": "Ping on local network" },
+      "support": { "label": "Technical support" }
+    },
+    "tariffs": {
+      "econom": {
+        "speed": "up to 10 Mb/s",
+        "daily": "9 UAH/day",
+        "features": ["Unlimited traffic", "Basic browsing", "Email & social media"]
+      },
+      "standart": {
+        "speed": "up to 200 Mb/s",
+        "daily": "11 UAH/day",
+        "features": ["Unlimited traffic", "Online gaming & streaming", "Wi-Fi router rental"]
+      },
+      "premium": {
+        "speed": "up to 1 Gb/s",
+        "daily": "12 UAH/day",
+        "features": ["Unlimited traffic", "4K on all devices", "Maximum GPON speed"]
+      }
+    },
+    "compare": [
+      { "label": "Speed", "values": ["up to 10 Mb/s", "up to 200 Mb/s", "up to 1 Gb/s"] },
+      { "label": "Traffic", "values": ["Unlimited", "Unlimited", "Unlimited"] },
+      { "label": "Wi-Fi router", "values": ["—", "Rental", "Rental"] },
+      { "label": "4K streaming", "values": ["—", "✓", "✓"] },
+      { "label": "Online gaming", "values": ["—", "✓", "✓"] },
+      { "label": "Gigabit", "values": ["—", "—", "✓"] }
+    ],
+    "calculatorReasons": {
+      "high": "High load: gaming, 4K, or many devices — Premium delivers maximum speed.",
+      "mid": "Medium load: Standart is ideal for work, streaming, and several devices.",
+      "low": "Basic use: Econom is enough for browsing, email, and social media."
+    },
+    "why": [
+      { "icon": "🔒", "title": "Reliability", "description": "Guaranteed speed and 24/7 connection stability on GPON." },
+      { "icon": "💬", "title": "Support", "description": "Qualified tech support always available — phone, email." },
+      { "icon": "⚡", "title": "Technology", "description": "Modern GPON technology for the best internet experience." },
+      { "icon": "🤖", "title": "AI assistant", "description": "Smart consultant helps pick a plan and answers questions." },
+      { "icon": "📍", "title": "Local", "description": "We serve Chuhuiv and the area — we know your needs." },
+      { "icon": "💰", "title": "Fair price", "description": "Premium speed from 9 UAH/day with no hidden fees." }
+    ],
+    "audiences": {
+      "youth": {
+        "title": "For gamers & streamers",
+        "subtitle": "Minimum ping — maximum wins",
+        "description": "Play online without lag, stream without buffering, and download patches in seconds.",
+        "highlights": ["Ping from 1 ms on local network", "Up to 1 Gbps for competitive games", "24/7 stability without drops"],
+        "imageAlt": "Young gamer playing online with low ping",
+        "nodeType": "Low-Latency Node",
+        "cta": "Plan for gamers"
+      },
+      "family": {
+        "title": "For the whole family",
+        "subtitle": "Everyone online — no waiting",
+        "description": "Simultaneous streaming, learning, and work on multiple devices without quality loss.",
+        "highlights": ["Up to 200 Mbps for multiple devices", "4K Netflix, YouTube & Disney+", "Router rental"],
+        "imageAlt": "Family watching a movie online",
+        "nodeType": "Multi-Device Hub",
+        "cta": "Family plan"
+      },
+      "business": {
+        "title": "For work & business",
+        "subtitle": "Stability = productivity",
+        "description": "Video calls, cloud services, and remote work without interruptions.",
+        "highlights": ["Stable upload for Zoom/Teams", "Low ping for VPN", "24/7 support"],
+        "imageAlt": "Professional working remotely on a laptop",
+        "nodeType": "Priority Channel",
+        "cta": "Work plan"
+      }
+    },
+    "faq": {
+      "connection-time": {
+        "question": "How fast is installation?",
+        "answer": "Usually 1–3 business days after you submit a request. Our technician will call to schedule a convenient time."
+      },
+      "equipment": {
+        "question": "Do I need to buy extra equipment?",
+        "answer": "We provide a modern Wi-Fi router for rent, or you can use your own if it's compatible with our network."
+      },
+      "payment": {
+        "question": "How can I pay?",
+        "answer": "Pay online via your account, banking apps, or self-service terminals."
+      },
+      "technology": {
+        "question": "What technology does MESH use?",
+        "answer": "We use modern GPON (fiber) technology, delivering stable speeds up to 1 Gbps and low ping."
+      },
+      "coverage": {
+        "question": "Which areas are covered?",
+        "answer": "MESH serves Chuhuiv and nearby villages: Malynivka, Stara/Nova Pokrovka, Bashkyrivka, Korobochkyne, Vasyliyiv Khutir, Eskhar."
+      },
+      "support": {
+        "question": "How do I reach tech support?",
+        "answer": "Call +38 (096) 686-04-28, +38 (095) 934-77-78, or +38 (063) 123-63-33. Support is available 24/7."
+      }
+    }
+  }
+}
