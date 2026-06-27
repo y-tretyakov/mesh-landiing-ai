@@ -13,7 +13,7 @@
 | Frontend | [Nuxt 4](https://nuxt.com), Vue 3, TypeScript |
 | Стили | Tailwind CSS, `@tailwindcss/typography` |
 | i18n | `@nuxtjs/i18n` — украинский (по умолчанию), русский, английский |
-| Изображения | `@nuxt/image` (WebP/AVIF, опционально Cloudflare Images) |
+| Изображения | `@nuxt/image` (WebP/AVIF, ipx — free tier) |
 | Хостинг | Cloudflare Pages (Nitro preset `cloudflare_pages`) |
 | База данных | Cloudflare D1 (SQLite) — заявки, отзывы, аналитика |
 | AI | Google Gemini API — консультант по тарифам и FAQ |
@@ -107,7 +107,6 @@ npm run preview
 | `GEMINI_API_KEY` | Secret | Ключ Google Gemini для `/api/gemini` |
 | `ADMIN_SECRET` | Secret | Пароль для `/admin` |
 | `NUXT_PUBLIC_SITE_URL` | Public | Канонический URL сайта (по умолчанию `https://mesh.org.ua`) |
-| `NUXT_PUBLIC_CF_IMAGES_HASH` | Public | Hash Cloudflare Images (опционально) |
 | `NUXT_PUBLIC_SOCIAL_TELEGRAM` | Public | Ссылка Telegram |
 | `NUXT_PUBLIC_SOCIAL_FACEBOOK` | Public | Ссылка Facebook |
 | `NUXT_PUBLIC_SOCIAL_YOUTUBE` | Public | Ссылка YouTube |
@@ -126,15 +125,19 @@ npm run deploy
 
 Требуется авторизация Wrangler (`npx wrangler login`).
 
-### Через GitHub Actions
+### Через GitHub Actions (PROD)
 
 Workflow: `.github/workflows/deploy.yml`
 
 При пуше в `main` автоматически:
 1. `npm ci` + `npm run build`
-2. `wrangler pages deploy dist --project-name=mesh-landing`
+2. `wrangler pages deploy dist --project-name=mesh-landing` (production)
 
-**Секреты в репозитории:**
+### Через GitHub Actions (DEV)
+
+При пуше в `dev` — автоматический preview-деплой в тот же Pages-проект (с D1 базой `mesh-leads-dev`).
+
+**Секреты репозитория (общие):**
 
 | Секрет | Описание |
 |--------|---------|
@@ -145,10 +148,12 @@ Workflow: `.github/workflows/deploy.yml`
 ### Первый деплой Cloudflare
 
 1. Создайте проект Pages `mesh-landing`
-2. Создайте D1 базу `mesh-leads`, скопируйте `database_id` в `wrangler.toml`
-3. Привяжите D1 binding `DB` к Pages-проекту
+2. Создайте D1 базы: `mesh-leads` (PROD) и `mesh-leads-dev` (DEV/preview)
+3. Привяжите D1 binding `DB`:
+   - Production → `mesh-leads`
+   - Preview → `mesh-leads-dev`
 4. Добавьте секреты в Pages (GEMINI_API_KEY, ADMIN_SECRET)
-5. Запустите `npm run db:migrate:remote`
+5. Запустите `npm run db:migrate:remote` для PROD и `wrangler d1 migrations apply mesh-leads-dev --remote` для DEV
 
 ---
 

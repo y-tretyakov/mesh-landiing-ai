@@ -6,7 +6,7 @@ pages_build_output_dir = "dist"
 [[d1_databases]]
 binding = "DB"
 database_name = "mesh-leads"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "b3772471-72e6-493c-8d18-9605afa051cb"
 migrations_dir = "migrations"
 
 [vars]

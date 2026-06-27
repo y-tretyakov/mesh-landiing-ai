@@ -34,7 +34,7 @@ function selectTariff(tariffId: string) {
             :class="i % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'"
           >
             <div class="relative aspect-[16/10] w-full overflow-hidden lg:aspect-auto lg:w-1/2">
-              <img
+              <NuxtImg
                 :src="audience.image"
                 :alt="audience.imageAlt"
                 class="h-full w-full object-cover"
@@ -42,7 +42,8 @@ function selectTariff(tariffId: string) {
                 decoding="async"
                 width="640"
                 height="400"
-              >
+                format="webp"
+              />
               <div class="absolute inset-0 bg-gradient-to-t from-mesh-void/80 to-transparent lg:bg-gradient-to-r" />
             </div>
 

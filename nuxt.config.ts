@@ -70,11 +70,6 @@ export default defineNuxtConfig({
       lg: 1024,
       xl: 1280,
     },
-    cloudflare: {
-      baseURL: process.env.NUXT_PUBLIC_CF_IMAGES_HASH
-        ? `https://imagedelivery.net/${process.env.NUXT_PUBLIC_CF_IMAGES_HASH}`
-        : undefined,
-    },
   },
   nitro: {
     preset: 'cloudflare_pages',
@@ -99,7 +94,6 @@ export default defineNuxtConfig({
     adminSecret: process.env.ADMIN_SECRET || '',
     public: {
       siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://mesh.org.ua',
-      cloudflareImagesAccountHash: process.env.NUXT_PUBLIC_CF_IMAGES_HASH || '',
       socialTelegram: process.env.NUXT_PUBLIC_SOCIAL_TELEGRAM || '',
       socialFacebook: process.env.NUXT_PUBLIC_SOCIAL_FACEBOOK || '',
       socialYoutube: process.env.NUXT_PUBLIC_SOCIAL_YOUTUBE || '',
